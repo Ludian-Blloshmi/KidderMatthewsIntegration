@@ -1,0 +1,33 @@
+{
+    "al.backgroundCodeAnalysis": true,
+    "al.codeAnalyzers": [
+        "${CodeCop}",
+        "${UICop}",
+        "${PerTenantExtensionCop}"
+    ],
+    "al.enableCodeAnalysis": true,
+    "al.enableCodeActions": true,
+    "al.packageCachePath": "./.alpackages",
+    "al.ruleSetPath": "./.codeAnalysis/ruleset.json",
+    "CRS.ObjectNamePrefix": "TMC_",
+    "CRS.AlSubFolderName": "src",
+    "CRS.ExtensionObjectNamePattern": "<Prefix><BaseNameShort>",
+    "CRS.FileNamePattern": "<ObjectNameShort>.<ObjectTypeShortPascalCase>.al",
+    "CRS.FileNamePatternExtensions": "<ObjectNameShort>.<ObjectTypeShortPascalCase>.al",
+    "CRS.FileNamePatternPageCustomizations": "<ObjectNameShort>.ObjectTypeShortPascalCase>.al",
+    "CRS.RenameWithGit": false,
+    "CRS.ObjectNameSuffix": "",
+    "alOutline.codeCleanupActions": [
+        "RemoveWithStatements",
+        "RemoveUnusedVariables",
+        "RemoveBeginEnd",
+        "RemoveEmptySections",
+        "RemoveEmptyLines",
+        "AddMissingParentheses",
+        "SortProperties",
+        "SortVariables",
+        "FixKeywordsCase",
+        "FixIdentifiersCase",
+        "ConvertObjectIdsToNames"
+    ]
+}
